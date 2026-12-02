@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/29ObjectArrayForHighestGrade` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppObjectArrayForHighestGrade`](https://github.com/YuZhangWang/CppObjectArrayForHighestGrade) |
-| 配套博客 | [Object Array For Highest Grade](https://yuzhang.wang/project-cpp-object-array-for-highest-grade/) |
+| 配套博客 | [Object Array For Highest Grade](https://yuzhang.wang/221-cpp-object-array-for-highest-grade/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Object Array For Highest Grade](https://yuzhang.wang/project-cpp-object-array-for-highest-grade/)
+- 博客文章：[Object Array For Highest Grade](https://yuzhang.wang/221-cpp-object-array-for-highest-grade/)
 - GitHub 仓库：[CppObjectArrayForHighestGrade](https://github.com/YuZhangWang/CppObjectArrayForHighestGrade)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
